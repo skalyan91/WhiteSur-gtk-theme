@@ -31,9 +31,9 @@ $alt_fg_color:                      if($variant == 'light', #424242, #afafaf);
 $hint_fg_color:                     if($variant == 'light', #565656, #999999);
 
 @if $scheme == 'nord' {
-  $base_color:                      if($variant == 'light', #fbfcfd, if($darker == 'true', #1d2025, #252932));
+  $base_color:                      if($variant == 'light', #e5e9f0, if($darker == 'true', #1d2025, #252932));
   $text_color:                      if($variant == 'light', #2b303b, #d3d7df);
-  $bg_color:                        if($variant == 'light', #f3f4f6, if($darker == 'true', #23272f, #2b303b));
+  $bg_color:                        if($variant == 'light', #d8dee9, if($darker == 'true', #23272f, #2b303b));
   $fg_color:                        if($variant == 'light', #1e222a, #d9dce3);
   $alt_fg_color:                    if($variant == 'light', #383f4d, #a2abbc);
   $hint_fg_color:                   if($variant == 'light', #495265, #8994a9);
@@ -140,7 +140,7 @@ $header_highlight:                  if($variant == 'dark', if($darker == 'true',
 $header_fg:                         if($variant == 'light', #575757, #FDFDFD);
 
 @if $scheme == 'nord' {
-  $header_bg:                       if($variant == 'light', #fbfcfd, if($darker == 'true', #191c23, #2e3440));
+  $header_bg:                       if($variant == 'light', #e5e9f0, if($darker == 'true', #191c23, #2e3440));
   $header_highlight:                if($variant == 'dark', if($darker == 'true', #1e222a, #383f4e), #f3f4f7); // For metacity
   $header_fg:                       if($variant == 'light', #57647f, #f8f9fc);
 }
@@ -156,7 +156,7 @@ $opacity: 0.96;
 
 @if $trans=='true' {
   @if $variant=='light' {
-    $dark_sidebar_bg:                 rgba(if($scheme == 'nord', #eeeff2, #f0f0f0), $opacity);
+    $dark_sidebar_bg:                 rgba(if($scheme == 'nord', #eceff4, #f0f0f0), $opacity);
   } @else {
     @if $scheme == 'nord' {
       $dark_sidebar_bg:               rgba(if($darker == 'true', #22262e, #2b303b), $opacity);
@@ -166,7 +166,7 @@ $opacity: 0.96;
   }
 } @else {
   @if $variant=='light' {
-    $dark_sidebar_bg:                 if($scheme == 'nord', #eeeff2, #f0f0f0);
+    $dark_sidebar_bg:                 if($scheme == 'nord', #eceff4, #f0f0f0);
   } @else {
     @if $scheme == 'nord' {
       $dark_sidebar_bg:               if($darker == 'true', #22262e, #2b303b);
@@ -223,10 +223,10 @@ $submenu_bg_color:                  if($variant == 'light', rgba(white, 1), rgba
 }
 
 @if $scheme == 'nord' {
-  $submenu_bg_color:                  if($variant == 'light', rgba(#fbfcfd, 1), rgba(#fbfcfd, 0.1));
+  $submenu_bg_color:                  if($variant == 'light', rgba(#e5e9f0, 1), rgba(#e5e9f0, 0.1));
 
   @if $trans=='true' {
-    $submenu_bg_color:                if($variant == 'light', rgba(#fbfcfd, 0.75), rgba(#464f60, 0.75));
+    $submenu_bg_color:                if($variant == 'light', rgba(#e5e9f0, 0.75), rgba(#464f60, 0.75));
   }
 }
 
@@ -252,7 +252,7 @@ $panel_bg:                          if($variant == 'light', #f1f1f1, if($darker 
 $panel_text:                        if($variant == 'light', #363636, white);
 
 @if $scheme == 'nord' {
-  $panel_text:                      if($variant == 'light', #2d333f, #fbfcfd);
+  $panel_text:                      if($variant == 'light', #2d333f, #e5e9f0);
 }
 
 $panel_fg:                          if($trans == 'true' and $panel_font == 'white', white, $panel_text);
@@ -283,7 +283,7 @@ $entry_highlight:                   gtkalpha($selection_mode_bg, 0.75);
 $button_bg:                         if($variant == 'light', white, #656565);
 
 @if $scheme == 'nord' {
-  $button_bg:                       if($variant == 'light', #fbfcfd, #556075);
+  $button_bg:                       if($variant == 'light', #e5e9f0, #556075);
 }
 
 $button_border:                     $borders_color;

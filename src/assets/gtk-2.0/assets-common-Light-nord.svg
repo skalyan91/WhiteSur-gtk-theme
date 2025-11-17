@@ -581,9 +581,9 @@
      rx="0"
      ry="0"
      color="#000000"
-     fill="#f3f5f6"
+     fill="#d8dee9"
      id="rect180"
-     style="fill:#f3f4f6;fill-opacity:1" />
+     style="fill:#d8dee9;fill-opacity:1" />
   <g
      id="button"
      transform="translate(7,283.64)">
@@ -594,7 +594,7 @@
        height="22"
        rx="4"
        ry="4"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        filter="url(#filter1798)"
        id="rect182" />
     <rect
@@ -742,7 +742,7 @@
            rx="2"
            ry="2"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            id="rect212" />
       </g>
     </g>
@@ -779,7 +779,7 @@
            rx="2"
            ry="2"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            id="rect221" />
       </g>
     </g>
@@ -806,7 +806,7 @@
            rx="13.224"
            ry="13.246"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            stroke-width="0"
            id="rect251" />
       </g>
@@ -933,7 +933,7 @@
            rx="13.224"
            ry="13.246"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            stroke-width="0"
            id="rect301" />
       </g>
@@ -972,7 +972,7 @@
          rx="2"
          ry="2"
          color="#000000"
-         fill="#fbfcfd"
+         fill="#e5e9f0"
          stroke-width="0"
          id="rect312" />
     </g>
@@ -1007,7 +1007,7 @@
            rx="13.224"
            ry="13.246"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            stroke-width="0"
            id="rect344" />
       </g>
@@ -1048,7 +1048,7 @@
          rx="2"
          ry="2"
          color="#000000"
-         fill="#fbfcfd"
+         fill="#e5e9f0"
          stroke-width="0"
          id="rect368" />
     </g>
@@ -1150,7 +1150,7 @@
            rx="13.224"
            ry="13.246"
            color="#000000"
-           fill="#fbfcfd"
+           fill="#e5e9f0"
            stroke-width="0"
            id="rect398" />
       </g>
@@ -1223,7 +1223,7 @@
        height="22"
        rx="2.5"
        ry="2.5"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke="#fefefe"
        stroke-opacity=".058824"
        id="rect420" />
@@ -1297,7 +1297,7 @@
        height="22"
        rx="4"
        ry="4"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect443" />
   </g>
   <g
@@ -1344,7 +1344,7 @@
        height="24"
        rx="0"
        ry="0"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect460" />
     <rect
        x="-2"
@@ -1353,7 +1353,7 @@
        height="22"
        rx="3"
        ry="3"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect462" />
     <rect
        x="-2.5"
@@ -1385,7 +1385,7 @@
        height="24"
        rx="0"
        ry="0"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect478" />
     <rect
        x="66"
@@ -1427,7 +1427,7 @@
        height="22"
        rx="3"
        ry="3"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect487" />
     <rect
        x="-2.5"
@@ -1612,7 +1612,7 @@
        height="24"
        rx="0"
        ry="0"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect537" />
     <rect
        transform="scale(-1,1)"
@@ -1622,7 +1622,7 @@
        height="22"
        rx="3"
        ry="3"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect539" />
     <rect
        x="-2.5"
@@ -1656,7 +1656,7 @@
        height="24"
        rx="0"
        ry="0"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect555" />
     <rect
        x="66"
@@ -1699,7 +1699,7 @@
        height="22"
        rx="3"
        ry="3"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect564" />
     <rect
        x="-2.5"
@@ -1733,7 +1733,7 @@
        height="24"
        rx="0"
        ry="0"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect578" />
     <rect
        x="66"
@@ -2149,7 +2149,7 @@
        height="9"
        rx=".99998"
        ry="1"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect674" />
     <rect
        x="451"
@@ -2180,7 +2180,7 @@
        height="9"
        rx=".99997"
        ry="1"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect681" />
     <rect
        x="437"
@@ -2324,7 +2324,7 @@
        cx="228.5"
        cy="-20.138"
        r="7"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke="#f9fafb"
        id="circle720" />
   </g>
@@ -2344,7 +2344,7 @@
        cx="247.42"
        cy="-20.138"
        r="7"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke="#f9fafb"
        id="circle725" />
   </g>
@@ -2433,7 +2433,7 @@
      y="6.5"
      width="9"
      height="9"
-     fill="#fbfcfd"
+     fill="#e5e9f0"
      stroke="#d9dce3" />
   <g
      id="tab-top-active"
@@ -2453,7 +2453,7 @@
        height="31"
        rx="1.3878e-16"
        ry="1.3878e-16"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke-width="0"
        id="rect749" />
   </g>
@@ -2475,7 +2475,7 @@
        height="31"
        rx="1.3878e-16"
        ry="1.3878e-16"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke-width="0"
        id="rect754" />
   </g>
@@ -2497,7 +2497,7 @@
        height="31"
        rx="1.3878e-16"
        ry="1.3878e-16"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke-width="0"
        id="rect759" />
   </g>
@@ -2519,7 +2519,7 @@
        height="31"
        rx="1.3878e-16"
        ry="1.3878e-16"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        stroke-width="0"
        id="rect764" />
   </g>
@@ -2539,7 +2539,7 @@
        y="19"
        width="2"
        height="2"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect769" />
   </g>
   <g
@@ -2558,7 +2558,7 @@
        y="19"
        width="2"
        height="2"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect774" />
   </g>
   <rect
@@ -2580,7 +2580,7 @@
        y="111"
        width="24"
        height="32"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="rect778" />
     <rect
        x="437"
@@ -2598,7 +2598,7 @@
        y="-87.638"
        width="10"
        height="28"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect783" />
     <rect
        x="419"
@@ -2697,7 +2697,7 @@
        height="22"
        rx="4"
        ry="4"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect803" />
   </g>
   <g
@@ -2960,7 +2960,7 @@
     <path
        transform="translate(-113,-345.64)"
        d="m110 66v24h26v-24zm3.5 1h19c1.385 0 2.5 1.115 2.5 2.5v17c0 1.385-1.115 2.5-2.5 2.5h-19c-1.385 0-2.5-1.115-2.5-2.5v-17c0-1.385 1.115-2.5 2.5-2.5z"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="path877" />
     <rect
        x="-2.5"
@@ -2981,7 +2981,7 @@
      height="18"
      rx="2.7756e-17"
      ry="2.7756e-17"
-     fill="#fbfcfd" />
+     fill="#e5e9f0" />
   <rect
      id="entry-background-disabled"
      x="87"
@@ -2998,7 +2998,7 @@
     <path
        transform="translate(40,-428.64)"
        d="m-43 149v24h26v-24zm3 1h18c1.108 0 2 0.892 2 2v18c0 1.108-0.892 2-2 2h-18c-1.108 0-2-0.892-2-2v-18c0-1.108 0.892-2 2-2z"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="path891" />
     <rect
        x="-2.5"
@@ -3026,7 +3026,7 @@
     <path
        transform="translate(40,-428.64)"
        d="m-43 149v24h26v-24zm3 1h18c1.108 0 2 0.892 2 2v18c0 1.108-0.892 2-2 2h-18c-1.108 0-2-0.892-2-2v-18c0-1.108 0.892-2 2-2z"
-       fill="#f3f5f6"
+       fill="#d8dee9"
        id="path905" />
     <rect
        x="-2.5"
@@ -3055,9 +3055,9 @@
        y="-172.64"
        width="24"
        height="32"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="rect919"
-       style="fill:#fbfcfd;fill-opacity:1" />
+       style="fill:#e5e9f0;fill-opacity:1" />
     <rect
        x="456"
        y="-141.64"
@@ -3090,7 +3090,7 @@
   <g
      id="menu-arrow-prelight"
      transform="matrix(0 1 1 0 21.638 367)"
-     fill="#fbfcfd">
+     fill="#e5e9f0">
     <path
        d="m-22 35.362h12v12h-12z"
        opacity="0"
@@ -3098,7 +3098,7 @@
        id="path930" />
     <path
        d="m-16 36.362h5l-5 7-5-7z"
-       fill="#fbfcfd"
+       fill="#e5e9f0"
        id="path932" />
   </g>
   <path

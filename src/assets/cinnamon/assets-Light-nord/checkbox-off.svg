@@ -53,7 +53,7 @@
       <stop
          id="stop1615"
          offset="0"
-         style="stop-color:#fbfcfd;stop-opacity:1" />
+         style="stop-color:#e5e9f0;stop-opacity:1" />
       <stop
          id="stop1617"
          offset="1"
@@ -61,7 +61,7 @@
     </linearGradient>
   </defs>
   <sodipodi:namedview
-     pagecolor="#fbfcfd"
+     pagecolor="#e5e9f0"
      bordercolor="#666666"
      borderopacity="1"
      objecttolerance="10"
@@ -124,7 +124,7 @@
              ry="2.461539" />
           <rect
              ry="2.1538463"
-             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#fbfcfd;fill-opacity:1;stroke:none;stroke-width:1.07692313;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
+             style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:#e5e9f0;fill-opacity:1;stroke:none;stroke-width:1.07692313;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;enable-background:accumulate"
              id="rect5147-9-1-5-7-6-3-70"
              width="14"
              height="13.999997"

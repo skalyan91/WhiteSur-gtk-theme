@@ -38,8 +38,8 @@ for theme in '' '-blue' '-purple' '-pink' '-red' '-orange' '-yellow' '-green' '-
         bg_color='#2b303b'
         base_color='#1e222a'
       else
-        bg_color='#f3f4f6'
-        base_color='#fbfcfd'
+        bg_color='#d8dee9'
+        base_color='#e5e9f0'
       fi
       case "$theme" in
         '')

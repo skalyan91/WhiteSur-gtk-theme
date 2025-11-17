@@ -33,7 +33,7 @@ for theme in '' '-blue' '-purple' '-pink' '-red' '-orange' '-yellow' '-green' '-
     esac
 
     if [[ "$type" == '-nord' ]]; then
-      menu_light='#fbfcfd'
+      menu_light='#e5e9f0'
       menu_dark='#2b303b'
 
       case "$theme" in

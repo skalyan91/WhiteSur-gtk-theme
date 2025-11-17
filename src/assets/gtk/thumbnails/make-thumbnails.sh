@@ -33,9 +33,9 @@ for theme in '' '-blue' '-purple' '-pink' '-red' '-orange' '-yellow' '-green' '-
     esac
 
     if [[ "$type" == '-nord' ]]; then
-      background_light='#f3f4f6'
+      background_light='#d8dee9'
       background_dark='#2b303b'
-      button_bg_light='#fbfcfd'
+      button_bg_light='#e5e9f0'
       button_bg_dark='#556075'
       case "$theme" in
         '')

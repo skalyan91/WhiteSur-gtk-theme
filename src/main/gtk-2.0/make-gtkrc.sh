@@ -42,9 +42,9 @@ for theme in '' '-blue' '-purple' '-pink' '-red' '-orange' '-yellow' '-green' '-
          insensitive_fg_color='#495265'
          dark_sidebar_bg='#323844'
       else
-         base_color='#fbfcfd'
+         base_color='#e5e9f0'
          text_color='#2d333e'
-         bg_color='#f3f4f6'
+         bg_color='#d8dee9'
          tooltip_bg_color='#f9fafb'
          insensitive_fg_color='#6a7792'
          dark_sidebar_bg='#f6f7f8'
