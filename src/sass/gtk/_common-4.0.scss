@@ -4913,11 +4913,17 @@ window.background.messagedialog {
   }
 }
 
+// Stacked (.compact) responses: shorter buttons, but only shorter. libadwaita
+// stacks them when they don't fit side by side, measuring them as they are
+// styled at the time; narrower when stacked (padding on every side), they
+// then fit, and side by side they don't again -- the dialog flipped between
+// the two forever. So the sides keep libadwaita's padding.
 dialog.alert {
   .compact.response-area {
     button {
       min-height: 24px;
-      padding: $container_padding;
+      padding-top: $container_padding;
+      padding-bottom: $container_padding;
     }
   }
 }
