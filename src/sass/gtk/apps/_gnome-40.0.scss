@@ -227,11 +227,14 @@ $flap_sidebar_size: 240px;
   }
 }
 
-// Floating Bar
+// Floating Bar: the view's colours, not white on the accent. Nautilus (47
+// and later) paints the bar's background from its own stylesheet -- the
+// view's -- which outranks the theme's, so white text, and the white stop
+// button, were left on a light background, unreadable in light mode.
 .floating-bar {
   padding: 2px;
-  background-color: $selected_bg_color;
-  color: $selected_fg_color;
+  background-color: $base_color;
+  color: $text_color;
   border-radius: $wm_radius - $container_padding;
   margin: $container_padding;
   box-shadow: $shadow_5;
@@ -241,7 +244,6 @@ $flap_sidebar_size: 240px;
     min-height: 24px;
     min-width: 24px;
     padding: 0;
-    @extend %selected-button;
   }
 }
 
