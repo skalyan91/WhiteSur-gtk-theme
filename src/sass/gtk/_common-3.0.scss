@@ -4112,10 +4112,12 @@ tooltip {
       border: 1px solid $wm_shadow;
       box-shadow: inset 0 0 0 1px $highlight_color;
 
-      // (No padding round the label: GTK 3 already sets a tooltip's
-      // contents in 6px -- the margin of the box in GtkTooltipWindow, which
-      // CSS can't reach -- so this doubled it, the text 13px from the edge.
-      // GTK 4's tooltips have no such margin, and keep theirs.)
+      // GNOME's spacing round the text, 6px above and below and 10px either
+      // side, as GTK 4's tooltips have it. GTK 3 already sets a tooltip's
+      // contents 6px in (the margin of the box in GtkTooltipWindow, which CSS
+      // can't reach): the label only makes up the sides. (6px all round on
+      // the label as well put the text 12px from every edge.)
+      label { padding: 0 4px; }
     }
   }
 
