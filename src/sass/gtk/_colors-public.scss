@@ -3,7 +3,10 @@
 // Sass thinks we're using the colors in the variables as strings and may shoot
 // warning, it's innocuous and can be defeated by using "" + $var
 
-$theme_text: currentColor;
+// The text colour itself, not currentColor: a program looking these up
+// (Qt's GTK 3 theme, for one) gets whatever its style context's colour is,
+// and for a widget outside any window that's GTK's initial colour, white.
+$theme_text: $text_color;
 
 @define-color theme_bg_color #{"" + $bg_color};
 @define-color theme_fg_color #{"" + $fg_color};
